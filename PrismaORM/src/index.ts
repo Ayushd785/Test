@@ -1,6 +1,6 @@
 import { PrismaClient } from "../generated/prisma";
 const prisma = new PrismaClient();
-
+//hello
 async function insertUser(
   email: string,
   password: string,
