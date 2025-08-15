@@ -8,6 +8,15 @@ async function insertUser(
   firstName: string,
   lastName: string
 ) {
+  // Input validation
+  if (!email || !password) {
+    throw new Error("Email and password are required");
+  }
+  
+  if (!email.includes("@")) {
+    throw new Error("Invalid email format");
+  }
+
   try {
     const res = await prisma.user.create({
       data: {
