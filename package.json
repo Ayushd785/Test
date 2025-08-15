@@ -11,5 +11,8 @@
   "description": "",
   "devDependencies": {
     "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "prisma": "^6.13.0"
   }
 }
