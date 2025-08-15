@@ -19,5 +19,4 @@ async function insertUser(
   console.log(res);
 }
 
-// Basic TypeScript setup
-console.log("Hello from Prisma ORM project!");
+insertUser("ayush@gmail","ayush","ayush", "kumar");
