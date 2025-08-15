@@ -1,0 +1,8 @@
+﻿generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = "postgresql://postgres:ayush%402004@localhost:5432/postgres"
+}
