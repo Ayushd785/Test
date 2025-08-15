@@ -34,4 +34,14 @@ async function insertUser(
   }
 }
 
-insertUser("ayush@gmail","ayush","ayush", "kumar");
+async function main() {
+  try {
+    await insertUser("ayush@gmail","ayush","ayush", "kumar");
+  } catch (error) {
+    console.error("Application error:", error);
+  } finally {
+    await prisma.();
+  }
+}
+
+main();
