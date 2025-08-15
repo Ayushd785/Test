@@ -8,7 +8,15 @@ async function insertUser(
   firstName: string,
   lastName: string
 ) {
-  // TODO: Implement user creation
+  const res = await prisma.user.create({
+    data: {
+      email,
+      password,
+      firstName,
+      lastName,
+    },
+  });
+  console.log(res);
 }
 
 // Basic TypeScript setup
