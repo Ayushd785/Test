@@ -8,15 +8,21 @@ async function insertUser(
   firstName: string,
   lastName: string
 ) {
-  const res = await prisma.user.create({
-    data: {
-      email,
-      password,
-      firstName,
-      lastName,
-    },
-  });
-  console.log(res);
+  try {
+    const res = await prisma.user.create({
+      data: {
+        email,
+        password,
+        firstName,
+        lastName,
+      },
+    });
+    console.log("User created successfully:", res);
+    return res;
+  } catch (error) {
+    console.error("Error creating user:", error);
+    throw error;
+  }
 }
 
 insertUser("ayush@gmail","ayush","ayush", "kumar");
